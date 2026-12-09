@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="box">
+    <h1>💰 My Expense Tracker</h1>
+
+    <input id="name" placeholder="What did you spend on? Eg: Food">
+    <input id="amount" type="number" placeholder="Amount ₹">
+    <input id="date" type="date">
+    <select id="category">
+      <option>Food</option>
+      <option>Travel</option>
+      <option>Shopping</option>
+      <option>Other</option>
+    </select>
+
+    <button onclick="addExpense()">Add Expense</button>
+
+    <div style="margin-top:10px; display:flex; gap:5px; flex-wrap:wrap;">
+      <button onclick="filterExpense('All')" style="background:#333;">All</button>
+      <button onclick="filterExpense('Food')" style="background:#333;">Food</button>
+      <button onclick="filterExpense('Travel')" style="background:#333;">Travel</button>
+      <button onclick="filterExpense('Shopping')" style="background:#333;">Shopping</button>
+      <button onclick="filterExpense('Other')" style="background:#333;">Other</button>
+    </div>
+
+    <h2>Total: ₹<span id="total">0</span></h2>
+
+    <ul id="list"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+        </html>
